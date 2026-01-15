@@ -1,0 +1,36 @@
+body{
+font-family: Arial, sans-serif;
+    background-color: #F1F5F9;
+}
+header{
+    border: 1px solid #F1F5F9;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #0ea5e9 ;
+    color: #F0F5FB;
+    margin-bottom: 10px;;
+}
+header div{
+text-decoration: underline;
+    background-color: #E0F2FE;
+    color: #FFECE9;
+    text-decoration: none;
+}
+main .profile{
+    padding-top: 35px;
+    padding-left: 21px; 
+    padding-bottom: 27px;;
+    margin: 23px;
+     border: 1px solid #F1F5F9;
+    border-radius: 10px;
+background-color: #FFFFFF;
+}
+main .cam-kết{
+   margin: 23px;
+    background-color: #ECFEFF;
+}
+footer{
+    background-color: #0F172A;
+    color: #D8E7EB;
+    text-align: center;
+}
